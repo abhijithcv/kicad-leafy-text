@@ -1,0 +1,24 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v1",
+  "name": "Leafy Text",
+  "description": "Convert PCB text into negative (knocked-out) silkscreen zones",
+  "description_full": "Converts selected text - including footprint Reference Designators and Values - into filled zones with the text shape subtracted out. Useful for creating clean, printer-friendly negative silkscreen labels (e.g. white boxes with the reference designator cut out as bare mask). Lets you set independent horizontal/vertical margins and choose which corners of the background shape are rounded.",
+  "identifier": "com.agamrobotics.kicad.leafy-text",
+  "type": "plugin",
+  "author": {
+    "name": "abhijithcv",
+    "contact": {
+      "email": "abhijithcv1212@gmail.com"
+    }
+  },
+  "license": "MIT",
+  "resources": {},
+  "versions": [
+    {
+      "version": "1.0.0",
+      "status": "stable",
+      "kicad_version": "10.0",
+      "runtime": "swig"
+    }
+  ]
+}
